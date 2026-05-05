@@ -6,7 +6,10 @@
 > Vishwakarma Institute of Technology, Pune | B.Tech Computer Engineering | CGPA 9.16/10  
 > Google Software Apprentice · Built AI agents for 15+ enterprise clients · Speaker @ Google "Build What's Next with AI" ·  Finalist — Meta OpenEnv Hackathon
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://aeo-diagnostic-fmbsi3qffesxn5esuvezgy.streamlit.app/)
+[![Demo Video](https://img.shields.io/badge/Demo-Watch%20on%20Drive-blue?logo=google-drive)](https://drive.google.com/file/d/1t4U9P_0kwu1TVLw1fm3hpQtiBK4J5VRW/view?usp=sharing)
+
+🔴 **[Live App](https://aeo-diagnostic-fmbsi3qffesxn5esuvezgy.streamlit.app/)** &nbsp;|&nbsp; 🎬 **[Demo Video](https://drive.google.com/file/d/1t4U9P_0kwu1TVLw1fm3hpQtiBK4J5VRW/view?usp=sharing)**
 
 ---
 
