@@ -1,0 +1,18 @@
+# Environment — never commit API keys
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Streamlit secrets (use secrets.toml.example as template)
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
