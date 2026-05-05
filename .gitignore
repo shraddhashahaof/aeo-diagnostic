@@ -6,6 +6,10 @@ __pycache__/
 *.py[cod]
 *.pyo
 
+# Virtual environment
+.venv/
+venv/
+
 # Streamlit secrets (use secrets.toml.example as template)
 .streamlit/secrets.toml
 
